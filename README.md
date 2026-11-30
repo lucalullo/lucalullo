@@ -57,8 +57,8 @@ Install: `pip install neurotabular`
 
 **Expert in Datasets and Notebooks**
 
-- **Datasets:** #21 of 12,348 (15 medals)
-- **Notebooks:** #173 of 57,482 (35 medals)
+- **Datasets:** #21 of 12,475 (15 medals)
+- **Notebooks:** #160 of 56,948 (37 medals)
 
 I publish datasets and notebooks focused on data quality, exploratory analysis, feature engineering, and predictive modeling.
 
