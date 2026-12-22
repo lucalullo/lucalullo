@@ -59,8 +59,10 @@ Install: `pip install neurotabular`
 
 **Expert in Datasets and Notebooks**
 
-- **Datasets:** #21 of 12,571 (17 medals)
-- **Notebooks:** #148 of 56,759 (37 medals)
+- **Datasets:** #20 of 12,791 (17 medals: 13 silver, 4 bronze)
+- **Notebooks:** #137 of 56,414 (43 bronze medals)
+
+*Rankings and medals as of December 22, 2026.*
 
 I publish datasets and notebooks focused on data quality, exploratory analysis, feature engineering, and predictive modeling.
 
@@ -85,7 +87,9 @@ A selection of projects spanning machine learning, data analysis, software devel
 | [Building Neural Networks](https://github.com/lucalullo/building-neural-networks) | Neural networks implemented from scratch using NumPy, covering backpropagation, mini-batch training, and deep networks evaluated on Fashion-MNIST. |
 | [Building Decision Trees](https://github.com/lucalullo/building-decision-trees) | Decision trees and gradient boosting implemented from first principles, including numerical and categorical splits, recursive growth, and missing-value handling. |
 
-## Technical skills
+## Technical skills & tools
+
+Languages, technologies, and concepts used throughout my projects, experiments, and ongoing learning.
 
 **Languages:** Python, SQL
 
@@ -99,11 +103,13 @@ A selection of projects spanning machine learning, data analysis, software devel
 
 **Development:** Git, GitHub, automated testing, Python packaging, reproducible experiments
 
+**AI-assisted development:** OpenAI Codex
+
 **Cloud:** Google Cloud
 
 ## Courses & certificates
 
-Selected training programs:
+Selected training programs with verifiable credentials:
 
 - [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/JGY2YT9EKO22), Google
 - [Production Machine Learning Systems](https://coursera.org/verify/8LGA7SDSC7AD), Google Cloud
@@ -114,4 +120,4 @@ Selected training programs:
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo)
+[Website](https://lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo)
