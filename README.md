@@ -4,11 +4,13 @@
 
 Python · SQL · Tabular Machine Learning · LLMs · AI Agents
 
-I develop open-source Python tools and machine learning projects, focusing on tabular learning, feature engineering, model evaluation, and reproducible experimentation.
+I am an independent data scientist with a primarily self-taught background, focusing on tabular machine learning, data analysis, language models, and AI agents.
 
-My work ranges from experimental algorithms and reusable Python libraries to applied data analysis, language models, AI agents, and machine learning implementations from first principles.
+My projects arise from practical problems, experimental ideas, and curiosity about how algorithms and AI systems work. They range from open-source Python libraries and applied data analysis to experimental algorithms and implementations from first principles.
 
-I prioritize automated testing, clear documentation, reproducibility, and transparent reporting of results and limitations.
+I use AI-assisted development tools, particularly Codex, to support implementation, debugging, testing, and code review. My projects are guided by my own ideas, observations, and experimental questions.
+
+I value automated testing, clear documentation, reproducibility, and transparent reporting of results and limitations.
 
 ## Open-source Python libraries
 
