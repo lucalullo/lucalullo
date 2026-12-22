@@ -8,7 +8,7 @@ I am an independent data scientist with a primarily self-taught background, focu
 
 My projects arise from practical problems, experimental ideas, and curiosity about how algorithms and AI systems work. They range from open-source Python libraries and applied data analysis to experimental algorithms and implementations from first principles.
 
-I use AI-assisted development tools, particularly Codex, to support implementation, debugging, testing, and code review. My projects are guided by my own ideas, observations, and experimental questions.
+I use AI-assisted development tools, particularly Codex, to support implementation, debugging, testing, and code review. My projects are guided by my own ideas, observations, and experimental questions. The extent of AI assistance varies across projects.
 
 I value automated testing, clear documentation, reproducibility, and transparent reporting of results and limitations.
 
@@ -87,9 +87,9 @@ A selection of projects spanning machine learning, data analysis, software devel
 | [Building Neural Networks](https://github.com/lucalullo/building-neural-networks) | Neural networks implemented from scratch using NumPy, covering backpropagation, mini-batch training, and deep networks evaluated on Fashion-MNIST. |
 | [Building Decision Trees](https://github.com/lucalullo/building-decision-trees) | Decision trees and gradient boosting implemented from first principles, including numerical and categorical splits, recursive growth, and missing-value handling. |
 
-## Technical skills & tools
+## Technologies & tools
 
-Languages, technologies, and concepts used throughout my projects, experiments, and ongoing learning.
+Languages, technologies, and concepts I use or explore through personal projects, independent study, and AI-assisted development. My level of experience varies across these areas.
 
 **Languages:** Python, SQL
 
@@ -109,15 +109,24 @@ Languages, technologies, and concepts used throughout my projects, experiments, 
 
 ## Courses & certificates
 
-Selected training programs with verifiable credentials:
+Selected completed training programs and verifiable credentials.
+
+### Professional certificates
 
 - [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/JGY2YT9EKO22), Google
+
+### Selected courses
+
 - [Production Machine Learning Systems](https://coursera.org/verify/8LGA7SDSC7AD), Google Cloud
 - [Supervised Machine Learning: Classification](https://coursera.org/verify/KQ5U39M158VI), IBM
+- [Supervised Machine Learning: Regression](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b), IBM
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
 - [Natural Language Processing on Google Cloud](https://coursera.org/verify/M3XGOAP8FFJF), Google Cloud
 - [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM
+- [Tools for Data Science](https://www.credly.com/badges/d6c0e2da-6557-49b7-8514-f47c69b0441a), IBM
+
+Additional digital credentials are available on my [Credly profile](https://www.credly.com/users/luca-lullo).
 
 ## Connect
 
-[Website](https://lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo)
+[Website](https://lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo) · [PyPI](https://pypi.org/user/luca-lullo/) · [DEV](https://dev.to/lucalullo) · [Credly](https://www.credly.com/users/luca-lullo)
