@@ -1,6 +1,6 @@
 # Luca Lullo
 
-**Data Scientist & Machine Learning Engineer**
+**Independent Data Scientist**
 
 Python · SQL · Tabular Machine Learning · LLMs · AI Agents
 
