@@ -129,4 +129,4 @@ Additional digital credentials are available on my [Credly profile](https://www.
 
 ## Connect
 
-[Website](https://lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo) · [PyPI](https://pypi.org/user/luca-lullo/) · [DEV](https://dev.to/lucalullo) · [Credly](https://www.credly.com/users/luca-lullo)
+[Website](https://www.lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo) · [PyPI](https://pypi.org/user/luca-lullo/) · [DEV](https://dev.to/lucalullo) · [Credly](https://www.credly.com/users/luca-lullo)
