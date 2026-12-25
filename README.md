@@ -126,10 +126,11 @@ Selected completed training programs and verifiable credentials.
 - [Unsupervised Machine Learning](https://coursera.org/verify/0ACIK1OUU1HI), IBM
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
 - [Customising Your Models with TensorFlow 2](https://coursera.org/verify/3VL3J2N7W50V), Imperial College London
+- [Python Project for Data Science](https://coursera.org/verify/KI1SPY1OYPBQ), IBM
 - [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM
 
 Additional digital credentials are available on my [Credly profile](https://www.credly.com/users/luca-lullo).
 
 ## Connect
 
-[Website](https://www.lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo) · [PyPI](https://pypi.org/user/luca-lullo/) · [DEV](https://dev.to/lucalullo) · [Credly](https://www.credly.com/users/luca-lullo)
+[Website](https://www.lucalullo.dev/) · [LinkedIn](https://www.linkedin.com/in/luca-lullo) · [Kaggle](https://www.kaggle.com/lucalullo) · [PyPI](https://pypi.org/user/luca-lullo/) · [DEV](https://dev.to/lucalullo) · [Reddit](https://www.reddit.com/user/lucalullo/)
