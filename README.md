@@ -115,15 +115,18 @@ Selected completed training programs and verifiable credentials.
 
 - [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/JGY2YT9EKO22), Google
 
+### Specializations
+
+- [Advanced Machine Learning on Google Cloud](https://coursera.org/verify/specialization/WVWTQ0GJY1U6), Google Cloud
+
 ### Selected courses
 
-- [Production Machine Learning Systems](https://coursera.org/verify/8LGA7SDSC7AD), Google Cloud
 - [Supervised Machine Learning: Classification](https://coursera.org/verify/KQ5U39M158VI), IBM
 - [Supervised Machine Learning: Regression](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b), IBM
+- [Unsupervised Machine Learning](https://coursera.org/verify/0ACIK1OUU1HI), IBM
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
-- [Natural Language Processing on Google Cloud](https://coursera.org/verify/M3XGOAP8FFJF), Google Cloud
+- [Customising Your Models with TensorFlow 2](https://coursera.org/verify/3VL3J2N7W50V), Imperial College London
 - [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM
-- [Tools for Data Science](https://www.credly.com/badges/d6c0e2da-6557-49b7-8514-f47c69b0441a), IBM
 
 Additional digital credentials are available on my [Credly profile](https://www.credly.com/users/luca-lullo).
 
