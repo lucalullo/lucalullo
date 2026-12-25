@@ -113,7 +113,7 @@ Selected completed training programs and verifiable credentials.
 
 ### Professional certificates
 
-- Google Data Analytics Professional Certificate, Google ([Coursera](https://coursera.org/verify/professional-cert/JGY2YT9EKO22) · [Badge](https://www.credly.com/go/DOAzzN9W))
+- [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/JGY2YT9EKO22), Google · [Badge](https://www.credly.com/badges/3e98b263-5e2c-416a-ba95-a27d3a06efd7)
 
 ### Specializations
 
@@ -121,13 +121,13 @@ Selected completed training programs and verifiable credentials.
 
 ### Selected courses
 
-- [Supervised Machine Learning: Classification](https://coursera.org/verify/KQ5U39M158VI), IBM
-- Supervised Machine Learning: Regression, IBM ([Coursera](https://coursera.org/verify/0BK00GE09YPB) · [Badge](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b))
-- [Unsupervised Machine Learning](https://coursera.org/verify/0ACIK1OUU1HI), IBM
+- [Supervised Machine Learning: Classification](https://coursera.org/verify/KQ5U39M158VI), IBM · [Badge](https://www.credly.com/badges/94098aff-89a8-492b-bedb-255febea1f44)
+- [Supervised Machine Learning: Regression](https://coursera.org/verify/0BK00GE09YPB), IBM · [Badge](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b)
+- [Unsupervised Machine Learning](https://coursera.org/verify/0ACIK1OUU1HI), IBM · [Badge](https://www.credly.com/badges/97d11320-3b64-4395-9f50-e4c9ce57fb68)
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
 - [Customising Your Models with TensorFlow 2](https://coursera.org/verify/3VL3J2N7W50V), Imperial College London
-- [Python Project for Data Science](https://coursera.org/verify/KI1SPY1OYPBQ), IBM
-- [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM
+- [Python Project for Data Science](https://coursera.org/verify/KI1SPY1OYPBQ), IBM · [Badge](https://www.credly.com/badges/acd2abde-289f-4b9a-8921-c0fee6bc832b)
+- [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM · [Badge](https://www.credly.com/badges/6a534d8b-8c42-4db8-ac34-8d6b94328cae)
 
 Additional digital credentials are available on my [Credly profile](https://www.credly.com/users/luca-lullo).
 
