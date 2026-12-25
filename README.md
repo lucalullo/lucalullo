@@ -113,7 +113,7 @@ Selected completed training programs and verifiable credentials.
 
 ### Professional certificates
 
-- [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/JGY2YT9EKO22), Google
+- Google Data Analytics Professional Certificate, Google ([Coursera](https://coursera.org/verify/professional-cert/JGY2YT9EKO22) · [Badge](https://www.credly.com/go/DOAzzN9W))
 
 ### Specializations
 
@@ -122,7 +122,7 @@ Selected completed training programs and verifiable credentials.
 ### Selected courses
 
 - [Supervised Machine Learning: Classification](https://coursera.org/verify/KQ5U39M158VI), IBM
-- [Supervised Machine Learning: Regression](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b), IBM
+- Supervised Machine Learning: Regression, IBM ([Coursera](https://coursera.org/verify/0BK00GE09YPB) · [Badge](https://www.credly.com/badges/c8f48043-bf00-4f99-a361-e73dc347bc5b))
 - [Unsupervised Machine Learning](https://coursera.org/verify/0ACIK1OUU1HI), IBM
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
 - [Customising Your Models with TensorFlow 2](https://coursera.org/verify/3VL3J2N7W50V), Imperial College London
