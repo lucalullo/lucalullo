@@ -4,6 +4,8 @@
 
 Python · SQL · Tabular Machine Learning · LLMs · AI Agents
 
+**[Portfolio](https://www.lucalullo.dev/)**
+
 I am an independent data scientist with a primarily self-taught background, focusing on tabular machine learning, data analysis, language models, and AI agents.
 
 My projects arise from practical problems, experimental ideas, and curiosity about how algorithms and AI systems work. They range from open-source Python libraries and applied data analysis to experimental algorithms and implementations from first principles.
@@ -20,11 +22,11 @@ Three of my machine learning libraries are available on PyPI.
 
 **[GitHub](https://github.com/lucalullo/codadapt) · [PyPI](https://pypi.org/project/codadapt/)**
 
-A Python library for tabular classification and regression based on adaptive coded memory and shared multi-resolution encoding.
+An experimental Python library for tabular classification and regression based on adaptive coded memory and shared multi-resolution encoding.
 
 - Binary and multiclass classification, and regression
 - scikit-learn-style estimator API
-- Automatic handling of mixed tabular data
+- Automatic handling of numerical, categorical, and missing data
 - Experimental modeling approach with a documented API
 
 Install: `pip install codadapt`
@@ -48,10 +50,10 @@ Install: `pip install morphtree`
 
 A PyTorch-based library for tabular classification and regression, designed to simplify neural network workflows on structured data.
 
-- Binary and multiclass classification, and regression
-- Automatic numerical and categorical preprocessing
-- scikit-learn-compatible API
-- Model evaluation, testing, and reproducible workflows
+- Binary and multiclass classification, and single-target regression
+- Automatic numerical and categorical preprocessing, with missing-value handling
+- scikit-learn-style estimator API
+- Support for estimator cloning, pipelines, and cross-validation
 
 Install: `pip install neurotabular`
 
@@ -59,10 +61,10 @@ Install: `pip install neurotabular`
 
 **Expert in Datasets and Notebooks**
 
-- **Datasets:** #20 of 12,791 (17 medals: 13 silver, 4 bronze)
-- **Notebooks:** #137 of 56,414 (43 bronze medals)
+- **Datasets:** #20 of 12,805 (17 medals: 13 silver, 4 bronze)
+- **Notebooks:** #131 of 56,244 (45 bronze medals)
 
-*Rankings and medals as of December 22, 2026.*
+*Rankings and medals as of December 27, 2026.*
 
 I publish datasets and notebooks focused on data quality, exploratory analysis, feature engineering, and predictive modeling.
 
@@ -80,8 +82,9 @@ A selection of projects spanning machine learning, data analysis, software devel
 | [Italian Justice System Analysis](https://github.com/lucalullo/italian-justice-system-analysis) | Exploratory analysis of Italian judicial workload from 2003 to 2024, examining civil and criminal proceedings, long-term trends, and population-adjusted indicators. |
 | [Building Agentic AutoML](https://github.com/lucalullo/building-agentic-automl) | Experimental AutoML system combining automated preprocessing, model selection, cross-validation, and rule-based experiment planning. |
 | [Building AI Agent](https://github.com/lucalullo/building-ai-agent) | Step-by-step implementation of AI agent components in Python, including local LLM-based tool routing, argument parsing, memory, and multi-step execution. |
+| [Building Supervised AI Agents](https://github.com/lucalullo/building-supervised-ai-agents) | Educational research project exploring independent supervision, task memory, and diagnosis-driven recovery, with adaptive supervision and comparative benchmarking as planned extensions. |
 | [Customer Support Agent](https://github.com/lucalullo/customer-support-agent) | Educational customer support agent built with Google ADK and Gemini, featuring automated request classification and human-in-the-loop escalation. |
-| [Neuralese](https://github.com/lucalullo/neuralese-textual-vs-latent-reasoning) | Experimental comparison of textual and latent reasoning using the same language model trained from scratch with TensorFlow, evaluating accuracy, resistance to unsupported answers, and inference latency. |
+| [Neuralese](https://github.com/lucalullo/neuralese-textual-vs-latent-reasoning) | Experimental comparison of textual and latent reasoning in a small language model trained from scratch with TensorFlow, evaluating accuracy on synthetic reasoning tasks, handling of missing information, and inference latency. |
 | [Building LLM](https://github.com/lucalullo/building-llm) | Language models implemented from first principles, from statistical approaches to a small decoder-only Transformer with training, evaluation, and instruction tuning. |
 | [Building LLM Technologies](https://github.com/lucalullo/building-llm-technologies) | Ten educational notebooks implementing core LLM mechanisms, including causal masking, positional encoding, multi-head attention, Transformer blocks, and token sampling. |
 | [Building Neural Networks](https://github.com/lucalullo/building-neural-networks) | Neural networks implemented from scratch using NumPy, covering backpropagation, mini-batch training, and deep networks evaluated on Fashion-MNIST. |
