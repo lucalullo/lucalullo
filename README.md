@@ -76,16 +76,17 @@ A selection of projects spanning machine learning, data analysis, software devel
 
 | Project | Description |
 |---|---|
-| [Predicting Electric Vehicle Purchases](https://github.com/lucalullo/predicting-electric-vehicle-purchases) | Custom gradient boosting implementation from scratch using NumPy and pandas, achieving **0.93827 private ROC-AUC** in a Kaggle competition. |
 | [BurOCRazia](https://github.com/lucalullo/burocrazia) | Privacy-focused offline application for recognizing Italian administrative documents using OCR, deterministic matching, and a traceable SQLite catalog. |
-| [Home Credit Default Risk](https://github.com/lucalullo/home-credit-default-risk) | Credit default prediction using multi-table feature engineering, XGBoost, Optuna optimization, and SHAP-based interpretation. |
-| [Italian Justice System Analysis](https://github.com/lucalullo/italian-justice-system-analysis) | Exploratory analysis of Italian judicial workload from 2003 to 2024, examining civil and criminal proceedings, long-term trends, and population-adjusted indicators. |
-| [Building Agentic AutoML](https://github.com/lucalullo/building-agentic-automl) | Experimental AutoML system combining automated preprocessing, model selection, cross-validation, and rule-based experiment planning. |
-| [Building AI Agent](https://github.com/lucalullo/building-ai-agent) | Step-by-step implementation of AI agent components in Python, including local LLM-based tool routing, argument parsing, memory, and multi-step execution. |
+| [Customer Support Agent](https://github.com/lucalullo/customer-support-agent) | Bilingual local customer support application featuring ticket management, source-backed reply drafts, human approval, and simulated delivery, built with FastAPI, React, and PostgreSQL. |
 | [Building Supervised AI Agents](https://github.com/lucalullo/building-supervised-ai-agents) | Educational research project exploring independent supervision, task memory, diagnosis-driven recovery, adaptive supervision, and comparative benchmarking in AI agents. |
-| [Customer Support Agent](https://github.com/lucalullo/customer-support-agent) | Educational customer support agent built with Google ADK and Gemini, featuring automated request classification and human-in-the-loop escalation. |
-| [Neuralese](https://github.com/lucalullo/neuralese-textual-vs-latent-reasoning) | Experimental comparison of textual and latent reasoning in a small language model trained from scratch with TensorFlow, evaluating accuracy on synthetic reasoning tasks, handling of missing information, and inference latency. |
+| [Automated Tabular ML for Kaggle Competitions](https://github.com/lucalullo/automated-tabular-ml-for-kaggle-competitions) | Applied machine learning workflow combining CodAdapt, MorphTree, and NeuroTabular through cross-validation, model selection, and ensembling. |
+| [Predicting Electric Vehicle Purchases](https://github.com/lucalullo/predicting-electric-vehicle-purchases) | Custom gradient boosting implementation from scratch using NumPy and pandas, achieving **0.93827 private ROC-AUC** in a Kaggle competition. |
 | [SmolLM2-135M: Local AI Efficiency](https://github.com/lucalullo/smollm2-135m-local-ai-efficiency) | Experimental study of Italian language adaptation, data efficiency, and local inference, comparing a small language model with TF-IDF and confidence-gated routing in terms of predictive quality, robustness under synthetic perturbations, and computational efficiency. |
+| [Neuralese](https://github.com/lucalullo/neuralese-textual-vs-latent-reasoning) | Experimental comparison of textual and latent reasoning in a small language model trained from scratch with TensorFlow, evaluating accuracy on synthetic reasoning tasks, handling of missing information, and inference latency. |
+| [Building Agentic AutoML](https://github.com/lucalullo/building-agentic-automl) | Experimental AutoML system combining automated preprocessing, model selection, cross-validation, and rule-based experiment planning. |
+| [Italian Justice System Analysis](https://github.com/lucalullo/italian-justice-system-analysis) | Exploratory analysis of Italian judicial workload from 2003 to 2024, examining civil and criminal proceedings, long-term trends, and population-adjusted indicators. |
+| [Home Credit Default Risk](https://github.com/lucalullo/home-credit-default-risk) | Credit default prediction using multi-table feature engineering, XGBoost, Optuna optimization, and SHAP-based interpretation. |
+| [Building AI Agent](https://github.com/lucalullo/building-ai-agent) | Step-by-step implementation of AI agent components in Python, including local LLM-based tool routing, argument parsing, memory, and multi-step execution. |
 | [Building LLM](https://github.com/lucalullo/building-llm) | Language models implemented from first principles, from statistical approaches to a small decoder-only Transformer with training, evaluation, and instruction tuning. |
 | [Building LLM Technologies](https://github.com/lucalullo/building-llm-technologies) | Ten educational notebooks implementing core LLM mechanisms, including causal masking, positional encoding, multi-head attention, Transformer blocks, and token sampling. |
 | [Building Neural Networks](https://github.com/lucalullo/building-neural-networks) | Neural networks implemented from scratch using NumPy, covering backpropagation, mini-batch training, and deep networks evaluated on Fashion-MNIST. |
@@ -131,7 +132,7 @@ Selected completed training programs and verifiable credentials.
 - [Getting Started with TensorFlow 2](https://coursera.org/verify/VMAG3VY9DQ5U), Imperial College London
 - [Customising Your Models with TensorFlow 2](https://coursera.org/verify/3VL3J2N7W50V), Imperial College London
 - [Python Project for Data Science](https://coursera.org/verify/KI1SPY1OYPBQ), IBM · [Badge](https://www.credly.com/badges/acd2abde-289f-4b9a-8921-c0fee6bc832b)
-- [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM · [Badge](https://www.credly.com/badges/6a534d8b-8c42-4d8b-ac34-8d6b94328cae)
+- [Databases and SQL for Data Science with Python](https://coursera.org/verify/FOM5M26DVH1X), IBM · [Badge](https://www.credly.com/badges/6a534d8b-8c42-4db8-ac34-8d6b94328cae)
 
 Additional digital credentials are available on my [Credly profile](https://www.credly.com/users/luca-lullo).
 
